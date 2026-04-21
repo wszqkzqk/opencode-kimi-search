@@ -16,10 +16,10 @@ Copy the pre-built single-file bundle to your OpenCode plugins directory:
 
 ```bash
 # For current project only
-cp dist/opencode-kimi-search.js /path/to/your/project/.opencode/plugins/
+install -D -m644 dist/opencode-kimi-search.js /path/to/your/project/.opencode/plugins/opencode-kimi-search.js
 
 # Or globally for all projects
-cp dist/opencode-kimi-search.js ~/.config/opencode/plugins/
+install -D -m644 dist/opencode-kimi-search.js ~/.config/opencode/plugins/opencode-kimi-search.js
 ```
 
 That's it. Restart OpenCode and the plugin is ready.
