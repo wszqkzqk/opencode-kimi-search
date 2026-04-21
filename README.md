@@ -20,6 +20,10 @@ install -D -m644 dist/opencode-kimi-search.js /path/to/your/project/.opencode/pl
 
 # Or globally for all projects
 install -D -m644 dist/opencode-kimi-search.js ~/.config/opencode/plugins/opencode-kimi-search.js
+
+# Or download directly from GitHub (no clone needed)
+curl -fsSL https://raw.githubusercontent.com/wszqkzqk/opencode-kimi-search/refs/heads/master/dist/opencode-kimi-search.js | \
+  install -D -m644 /dev/stdin ~/.config/opencode/plugins/opencode-kimi-search.js
 ```
 
 That's it. Restart OpenCode and the plugin is ready.
