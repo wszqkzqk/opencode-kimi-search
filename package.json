@@ -1,0 +1,40 @@
+{
+  "name": "opencode-kimi-search",
+  "version": "0.1.0",
+  "description": "OpenCode plugin for Kimi Search + Fetch tools (ported from OpenClaw)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "bundle": "esbuild src/index.ts --bundle --platform=node --target=es2022 --format=esm --outfile=dist/opencode-kimi-search.js --external:@opencode-ai/plugin --external:fs --external:path --external:os",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build && npm run bundle",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "kimi",
+    "search",
+    "fetch",
+    "web"
+  ],
+  "author": "",
+  "license": "GPL-3.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/opencode-kimi-search"
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": "*"
+  },
+  "devDependencies": {
+    "@opencode-ai/plugin": "latest",
+    "@types/node": "^24.4.0",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  }
+}
