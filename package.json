@@ -22,11 +22,11 @@
     "fetch",
     "web"
   ],
-  "author": "",
+  "author": "Zhou Qiankang <wszqkzqk@qq.com>",
   "license": "GPL-3.0-or-later",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/opencode-kimi-search"
+    "url": "https://github.com/wszqkzqk/opencode-kimi-search"
   },
   "peerDependencies": {
     "@opencode-ai/plugin": "*"
